@@ -1,0 +1,14 @@
+# Gradle
+.gradle
+build/
+
+# IDEs (IntelliJ, VSCode)
+.idea/
+.vscode/
+*.iml
+
+# Output/Logs
+*.log
+state_data.json
+.alertas.log
+reporte_final.txt

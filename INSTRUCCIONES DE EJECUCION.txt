@@ -1,0 +1,10 @@
+Se recomienda tener instalado JRE 11 y soporte de Gradle
+
+El archivo comprimido que se entrega contiene:
+Carpeta proyect/ (Código Fuente Completo): Contiene todos los archivos fuente (.java), la estructura de la arquitectura, y los archivos de configuración de Gradle (build.gradle.kts).
+
+Ejecutable con el nombre comunitel-monitor-app-executable.jar en la ruta 
+proyect/app/build/libs/comunitel-monitor-app-executable.jar
+
+Nota: Si la ejecucion no funciona con el archivo .jar, puede ejecutarlo manualmente a través de la terminal (CMD/PowerShell) con el siguiente comando, asegurándose de estar en la misma carpeta que el archivo JAR:
+java -jar comunitel-monitor-app-executable.jar
